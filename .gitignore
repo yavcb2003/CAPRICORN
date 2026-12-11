@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Configuracion local (claves API, rutas)
+.env
+
+# Datos personales generados en tiempo de ejecucion
+data/capri_memory.json
+data/last_webcam_peek.jpg
+data/cam_probe/*.jpg
+data/voice_out_*.wav
+data/test_voice.wav
+
+# Material de referencia de terceros
+referencias/
+referencias.rar
+data/ref_crops/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
